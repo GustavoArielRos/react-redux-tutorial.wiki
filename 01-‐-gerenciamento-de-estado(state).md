@@ -4,4 +4,6 @@
 * no login tem informações d eusuário e no profile essas informações mudam o profile
 * só que a gente que 
 * criamos o store que fica no "nível mais alto" e essa store  segura todos os states da aplicação
+* basicamente são states globais
+
 
